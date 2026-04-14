@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Volume Visualization</title>
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <!-- include THREE.js -->
+    <script src="three.js/build/three.js"></script>
+
+    <!-- include d3.js -->
+    <script src="d3.js/d3.v7.js"></script>
+
+    <script src="js/shader.js"></script>
+    <script src="js/mipShader.js"></script>
+    <script src="js/firsHitShader.js"></script>
+    <script src="js/volume.js"></script>
+    <script src="js/camera.js"></script>
+    <script src="js/vis2.js"></script>
+
+</head>
+
+<!-- call init function when page has loaded -->
+<body onload="init()">
+
+<h1>Volume Visualization</h1>
+
+<!-- data selector -->
+<p>Select your data here: <input id="upload" type="file"></p>
+
+<div class="container">
+
+    <!-- volume rendering container -->
+    <div id="viewContainer"></div>
+
+    <!-- container for interactive transfer function -->
+    <div id="tfContainer">
+        <div id="save">
+            <button id="saveButton">Save layer</button>
+            <button id="deleteButton">Delete layer</button>
+            <div id="arrayStrContainer">
+                <div class="button-text-container">
+                    <label for="surfaceColor" style="margin-right: 30px">Choose surface color: </label>
+                    <input type="color" id="surfaceColor" name="head" value="#ffffff" />
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
